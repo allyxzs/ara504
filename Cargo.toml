@@ -1,0 +1,18 @@
+[package]
+name = "ara504"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 504 Beleza & Estética — agenda de procedimentos, conflitos de horário e fidelização de clientes, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara504"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara504"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
